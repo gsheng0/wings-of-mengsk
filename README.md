@@ -25,7 +25,7 @@ The StarCraft II folder is normally:
    `metadata.txt` to a backup folder. Leave the subfolders (`swarm`, `void`, `voidprologue`, `nova`) alone.
 4. From `WoM 1.4.6.2 EN`, copy everything whose name ends in **`.SC2Mod`** (16 items, some are folders) into **`Mods`**.
    Copy each folder whole. Say yes to replacing older copies.
-5. Copy everything whose name ends in **`.SC2Map`** (30 files) and `metadata.txt` into **`Maps/Campaign`**. They must sit directly in
+5. Copy everything whose name ends in **`.SC2Map`** (31 files) and `metadata.txt` into **`Maps/Campaign`**. They must sit directly in
    `Campaign`, not in a folder inside it.
 6. Start StarCraft II: Campaign > Wings of Liberty.
 
@@ -42,7 +42,7 @@ StarCraft II/
     Campaign/
       traynor01.SC2Map
       tstory01.SC2Map
-      ... 28 more
+      ... 29 more
       metadata.txt
 ```
 
